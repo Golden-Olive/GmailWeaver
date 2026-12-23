@@ -1,4 +1,4 @@
-# appsscript-gamilewaver
+# appsscript-gmailweaver
 
 # GmailWeaver
 
